@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab5</title>
+</head>
+<body>
+
+    <form>
+        <input type="text" name="ad">
+        <input type="text" name="soyad">
+        <button type="submit">Göndər</button>
+    </form> <br>
+
+    <form action="qeydiyyat.php">
+        <input type="text" name="ad">
+        <button type="submit">Göndər</button>
+    </form> <br>
+
+    <form action="axtaris.php" method="get">
+        <input type="text" name="soyad">
+        <button type="submit">Göndər</button>
+    </form>
+    <br>
+    <form action="qeydiyyat.php" method="post">
+        <input type="text" name="ad">
+        <button type="submit">Göndər</button>
+    </form><br>
+
+    <form action="yukle.php"
+      method="post"
+      enctype="multipart/form-data">
+    <input type="file" name="sened">
+    <button type="submit">Yüklə</button>
+    </form> <br>
+
+    <form action="netice.php" target="_blank">
+        <button type="submit">Göndər</button>
+    </form><br>
+
+    <form autocomplete="on">
+        <input type="text" name="ad">
+    </form> <br>
+
+    <form action="axtaris.php" method="get">
+        <input type="text" name="ad">
+        <button type="submit">Axtar</button>
+    </form>
+<br>
+
+    <form action="qeydiyyat.php" method="post">
+        <input type="text" name="ad"> 
+        <input type="text" name="soyad">
+        <input type="email" name="email">
+        <input type="password" name="parol"> 
+        <button type="submit">Qeydiyyatdan keç</button>
+    </form> 
+    <br>
+
+    <form>
+        <input type="checkbox" name="sahe" value="proqramlasdirma">
+        <label>Proqramlaşdırma</label>
+    
+        <input type="checkbox" name="sahe" value="dizayn">
+        <label>Veb-dizayn</label>
+    
+        <input type="checkbox" name="sahe" value="verilenler">
+        <label>Verilənlər bazası</label>
+    </form> <br>
+
+    <select name="ixtisas">
+        <option value="">İxtisası seçin</option>
+        <option value="informatika">İnformatika</option>
+        <option value="riyaziyyat">Riyaziyyat</option>
+        <option value="komputer">Kompüter elmləri</option>
+    </select> <br>
+
+    <option value="" selected disabled>
+        İxtisası seçin
+    </option><br>
+    <label for="muraciet">Müraciətinizi yazın:</label>
+
+        <textarea id="muraciet"
+          name="muraciet"
+          rows="5"
+          cols="30">
+        </textarea>
+
+        <br>
+
+        <input type="file" name="sened">
+        <input type="text" name="ad"
+       placeholder="Adınızı daxil edin">
+        <button type="reset">Təmizlə</button>
+        <input type="email" name="email" required>
+        <input type="text"
+       name="universitet"
+       value="Mingəçevir Dövlət Universiteti"
+       readonly>
+       <input type="text"
+       name="kod"
+       value="IT101"
+       disabled>
+       <input type="text"
+       name="telefon"
+       maxlength="20">
+       <input type="number"
+       name="yas"
+       min="16"
+       max="60">
+       <br>
+
+       <iframe
+    src="https://example.com"
+    width="500"
+    height="300">
+</iframe>
+
+
+
+
+
+
+</body>
+</html>

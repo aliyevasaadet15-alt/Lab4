@@ -1,0 +1,9 @@
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('../font/Wittgenstein-Medium.woff2') format('woff2'),
+        url('../font/Wittgenstein-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}

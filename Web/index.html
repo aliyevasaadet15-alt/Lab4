@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <form>
+        <input type="text" name="ad">
+        <input type="text" name="Soyad">
+        <button type="submit">Göndər</button>
+    </form> <br>
+
+    <form action="Qeydiyyat.php">
+        <label for="Ad">Ad</label>
+        <input type="text" name="Ad">
+        <label for="Parol">Parol</label>
+        <input type="password">
+        <label for="email">email</label>
+        <input type="email">
+        <label for="Yaş">Yaş</label>
+        <input type="number">
+        <label for="Tarix">Tarix</label>
+        <input type="date">
+
+    </form>
+
+    <br>
+
+
+    <form action="axraris.php" method="post" enctype="multipart/form-data">
+        <input type="text" name="ad">
+        <button type="submit">axtar</button> <br>
+        <br>
+        
+    </form>
+
+    <form action="axtaris.php" method="post" enctype="multipart/form-data" >
+        <input type="file" name="sened">
+        <button type="submit">yukle</button>
+    </form>
+<br>
+    <form action="qeydiyyat.php" target="_blank">
+        <input type="text" name="ad">
+        <button type="submit">gonder</button>
+    </form>
+    
+    <br>
+    <form autocomplete="on">
+        <input type="text" name="ad">
+    </form> <br>
+    <form novalidate>
+        <input type="email" name="email" required>
+        <button type="submit">Göndər</button>
+    </form>
+    <br>
+
+    <form>
+        <input type="radio" name="tehsil" value="eyani">
+        <label>Əyani</label>
+    
+        <input type="radio" name="tehsil" value="qiyabi">
+        <label>Qiyabi</label>
+    </form>
+<form>
+    <input type="checkbox" name="tehsil" value="eyani">
+    <label>Əyani</label>
+
+    <input type="checkbox" name="tehsil" value="qiyabi">
+    <label>Qiyabi</label>
+</form> <br>
+
+
+<select name="ixtisas">
+    <option value="" selected disabled>İxtisası seçin</option>
+    <option value="informatika">İnformatika</option>
+    <option value="riyaziyyat">Riyaziyyat</option>
+    <option value="komputer">Kompüter elmləri</option>
+</select>
+<option value="" selected disabled>
+    İxtisası seçin
+</option>
+
+<input type="text" name="ad"
+       placeholder="Adınızı daxil edin">
+       <input type="email" name="email" required>
+
+</body>
+</html>

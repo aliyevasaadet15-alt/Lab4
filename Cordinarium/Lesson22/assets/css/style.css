@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    color: #fff;
+    background-color: rgb(78, 76, 76);
+}
+
+
+.wp-container{
+    display: flex;
+}
+
+.lorem{
+    width: 40%;
+    padding-top: 169px;
+    padding-left: 132px;
+    padding-bottom: 257px;
+}
+
+.wp-img{
+    width: 60%;
+    padding-top: 67px;
+    padding-right: 132px;
+    /* gap:18px; */
+}
+.wp-img_display{
+    display: flex;
+    flex-wrap: wrap;
+    gap:18px;
+}
+
+figure{
+    width: calc( (100% - 54px) / 4  );
+}
+
+figure img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.inspre{
+    font-size: 60px;
+    font-weight: 700;
+}
+
+.des{
+    color: #ff7878ea;
+}
+
+.creat{
+    color: rgb(62, 140, 192);
+}
+
+.text{
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 36px;
+}
+
+button{
+    margin-top: 24px;
+    padding: 24px 48px;
+    background-color: #fff;
+    color: #232323;
+    border-radius: 36px;
+    font-size: 24px;
+}
+
+@media (max-width: 1024px){
+    .wp-container{
+        flex-direction: column;
+    }
+    .lorem,
+    .wp-img{
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px){
+    p{font-size: 54px;}
+    figure{
+        width: calc((100% - 36px) / 3);
+    }
+}
+
+@media (max-width: 576px){
+    figure{
+        width: calc((100% - 18px) / 2);
+    }
+}

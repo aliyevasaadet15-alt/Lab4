@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.red{
+    position: absolute; 
+    width: 530px;
+    height: 500px;
+    background-color: rgb(255, 3, 3);
+    left: 390px;
+    top: 100px;
+}
+
+.blue{
+    position: absolute;
+    background-color: blue;
+    width: 25%;
+    height: 30%;
+    transform: rotate(50deg);
+    left: -10%;
+}
+
+.green{
+    position: absolute;
+    background-color: green;
+    border-radius: 50%;
+    width: 300px;
+    height: 300px;
+    left: 120px;
+    top: 100px;
+}
+
+.yellow{
+    position: absolute;
+    background-color: yellow;
+    width: 150px;
+    height: 150px;
+    top: 70px;
+    left: 75px;
+}
+
+.orange{
+    position: absolute;
+    background-color: orange;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    right: 0;
+    bottom: 0;
+}
