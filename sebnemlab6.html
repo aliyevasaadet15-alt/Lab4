@@ -1,0 +1,416 @@
+
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOVA | Digital Agency</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: white;
+    transition: 0.3s;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #11182b;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #8b7cff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 13px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #8b7cff;
+}
+
+.toggle {
+    background: #8b7cff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+}
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 8%;
+    background: linear-gradient(120deg, #11182b, #29205b);
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #9688ff;
+}
+
+.hero p {
+    color: #c4c7d5;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #8170ff;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #5945df;
+    transform: translateY(-4px);
+}
+
+.hero img {
+    width: 42%;
+    max-width: 480px;
+    border-radius: 20px;
+    box-shadow: 0 15px 50px #0008;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: #171f35;
+    padding: 30px;
+    border-radius: 15px;
+    transition: 0.3s;
+    border: 1px solid #29304b;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #8170ff;
+}
+
+.card h3 {
+    color: #a99eff;
+    margin: 15px 0;
+}
+
+.card p {
+    color: #bdc2d2;
+    line-height: 1.7;
+}
+
+.icon {
+    font-size: 35px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;
+    background: #171f35;
+    gap: 20px;
+}
+
+.stat h2 {
+    color: #9c8dff;
+    font-size: 40px;
+}
+
+.portfolio {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.portfolio img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.portfolio img:hover {
+    transform: scale(1.04);
+}
+
+.contact {
+    max-width: 650px;
+    margin: auto;
+    text-align: center;
+}
+
+.contact input, .contact textarea {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    background: #171f35;
+    color: white;
+    border: 1px solid #414b68;
+    border-radius: 8px;
+}
+
+.contact textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+footer {
+    text-align: center;
+    background: #11182b;
+    padding: 30px;
+    color: #aaa;
+}
+
+.light {
+    background: #f2f3fa;
+    color: #17182b;
+}
+
+.light header,
+.light footer,
+.light .card,
+.light .stats {
+    background: #ffffff;
+}
+
+.light nav a {
+    color: #17182b;
+}
+
+.light .hero {
+    background: linear-gradient(120deg, #e6e4ff, #d8d2ff);
+}
+
+.light .hero p,
+.light .card p {
+    color: #444;
+}
+
+.light .contact input,
+.light .contact textarea {
+    background: white;
+    color: #17182b;
+}
+
+@media(max-width: 800px) {
+    header {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        width: 100%;
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 35px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero img {
+        width: 100%;
+    }
+
+    .services, .portfolio {
+        grid-template-columns: 1fr;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NOVA.</div>
+
+    <nav>
+        <a href="#home">Ana səhifə</a>
+        <a href="#services">Xidmətlər</a>
+        <a href="#about">Haqqımızda</a>
+        <a href="#portfolio">Layihələr</a>
+        <a href="#contact">Əlaqə</a>
+    </nav>
+
+    <button class="toggle" onclick="mode()">☀ / ☾</button>
+</header>
+
+<div class="hero" id="home">
+    <div class="hero-text">
+        <h1>Gələcəyin rəqəmsal dünyasına <span>xoş gəlmisiniz.</span></h1>
+
+        <p>
+            Biz müasir texnologiyalar vasitəsilə
+            bizneslərin inkişafına kömək edən
+            innovativ rəqəmsal həllər yaradırıq.
+        </p>
+
+        <a href="#services" class="btn">Xidmətlərimiz</a>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900"
+    alt="Proqramlaşdırma və iş masası">
+</div>
+
+<section id="services">
+    <h2 class="section-title">Xidmətlərimiz</h2>
+
+    <div class="services">
+
+        <div class="card">
+            <div class="icon">💻</div>
+            <h3>Veb dizayn</h3>
+            <p>Müasir, rahat və istifadəçi dostu veb səhifələrin hazırlanması.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">📱</div>
+            <h3>Mobil tətbiqlər</h3>
+            <p>Mobil cihazlar üçün funksional və innovativ tətbiqlər.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🚀</div>
+            <h3>Digital marketinq</h3>
+            <p>Brendlərin internet üzərindən tanıdılması və inkişafı.</p>
+        </div>
+
+    </div>
+</section>
+
+<div class="stats" id="about">
+    <div class="stat">
+        <h2>120+</h2>
+        <p>Layihə</p>
+    </div>
+
+    <div class="stat">
+        <h2>85+</h2>
+        <p>Müştəri</p>
+    </div>
+
+    <div class="stat">
+        <h2>5+</h2>
+        <p>İllik təcrübə</p>
+    </div>
+</div>
+
+<section id="portfolio">
+    <h2 class="section-title">Son layihələrimiz</h2>
+
+    <div class="portfolio">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600" alt="Analitika layihəsi">
+
+        <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=600" alt="Veb dizayn layihəsi">
+
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600" alt="Rəqəmsal layihə">
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Bizimlə əlaqə</h2>
+
+    <div class="contact">
+        <form onsubmit="sendMessage(event)">
+            <input type="text" id="name" placeholder="Adınız" required>
+
+            <input type="email" placeholder="Email ünvanınız" required>
+
+            <textarea placeholder="Mesajınızı daxil edin" required></textarea>
+
+            <button class="btn" type="submit">Mesaj göndər</button>
+        </form>
+
+        <p id="result"></p>
+    </div>
+</section>
+
+<footer>
+    <h3>NOVA DIGITAL AGENCY</h3>
+    <p>© 2026 NOVA. Bütün hüquqlar qorunur.</p>
+</footer>
+
+<script>
+function mode() {
+    document.body.classList.toggle("light");
+}
+
+function sendMessage(event) {
+    event.preventDefault();
+
+    let name = document.getElementById("name").value;
+
+    document.getElementById("result").innerHTML =
+    "Təşəkkür edirik, " + name + "! Mesajınız qəbul edildi.";
+
+    event.target.reset();
+}
+</script>
+
+</body>
+</html>
